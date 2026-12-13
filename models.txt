@@ -1,0 +1,13 @@
+# Community Model Submissions for Spore Index
+#
+# Anyone — indie fine-tuners, quantizers, or labs — can open a 1-line PR adding
+# a public Hugging Face GGUF repository (`org/repo`) below. Once merged, our
+# automated GitHub Action mints a hybrid BEP-52 .torrent + Ed25519 manifest
+# with BEP-19 WebSeeds and ranks all models transparently by community traction.
+
+unsloth/Qwen3-0.6B-GGUF
+unsloth/Qwen3-4B-GGUF
+unsloth/Qwen3-8B-GGUF
+unsloth/gemma-3-4b-it-GGUF
+bartowski/Llama-3.2-3B-Instruct-GGUF
+unsloth/Qwen2.5-Coder-7B-Instruct-GGUF

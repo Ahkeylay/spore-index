@@ -1,0 +1,75 @@
+name: Auto-Mint Trending & Community Models
+
+on:
+  schedule:
+    # Run every 6 hours to catch newly released & breakout community GGUFs automatically
+    - cron: "0 */6 * * *"
+  push:
+    paths:
+      - "models.txt"
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "Optional specific Hugging Face org/repo to mint immediately"
+        required: false
+        default: ""
+      quant:
+        description: "Quant filter to mint (default Q4_K_M; leave blank for all quants)"
+        required: false
+        default: "Q4_K_M"
+      max_new:
+        description: "Max new trending/community models to mint in this run"
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+
+jobs:
+  auto-mint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install latest spore binary
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/Ahkeylay/spore/main/scripts/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Write signing key from secret
+        env:
+          SPORE_INDEX_SIGNING_KEY: ${{ secrets.SPORE_INDEX_SIGNING_KEY }}
+        run: |
+          if [ -z "$SPORE_INDEX_SIGNING_KEY" ]; then
+            echo "error: SPORE_INDEX_SIGNING_KEY secret is not configured in repo settings" >&2
+            exit 1
+          fi
+          printf '%s\n' "$SPORE_INDEX_SIGNING_KEY" > /tmp/spore-index.pem
+          chmod 600 /tmp/spore-index.pem
+
+      - name: Run meritocratic traction auto-minter
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python3 scripts/auto_mint.py \
+            --spore-bin spore \
+            --key /tmp/spore-index.pem \
+            --manifests-dir manifests \
+            --models-file models.txt \
+            --index-file index.json \
+            --max-new "${{ github.event.inputs.max_new || '5' }}" \
+            --quant "${{ github.event.inputs.quant || 'Q4_K_M' }}" \
+            ${{ github.event.inputs.repo != '' && format('--single-repo "{0}"', github.event.inputs.repo) || '' }}
+          rm -f /tmp/spore-index.pem
+
+      - name: Commit & push new verified manifests
+        run: |
+          git config user.name "spore-autominter[bot]"
+          git config user.email "spore-autominter@users.noreply.github.com"
+          git add manifests index.json
+          if git diff --cached --quiet; then
+            echo "No new manifests to publish."
+            exit 0
+          fi
+          git commit -m "chore(index): auto-mint trending & community GGUF releases"
+          git push

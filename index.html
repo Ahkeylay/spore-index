@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spore Index — Seed Open Weights Anywhere</title>
+  <style>
+    :root {
+      --bg: #080d0c;
+      --panel: #0f1716;
+      --panel-2: #152220;
+      --border: #203632;
+      --text: #eef6f2;
+      --muted: #84a59d;
+      --accent: #34d399;
+      --accent-2: #22d3ee;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --bad: #f87171;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(1200px 500px at 20% -10%, rgba(52,211,153,.14), transparent 60%),
+                  radial-gradient(900px 450px at 90% 0%, rgba(34,211,238,.11), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
+      gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 22px; margin-bottom: 24px;
+    }
+    .brand h1 {
+      margin: 0; font-size: 28px; letter-spacing: -0.02em;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .badge {
+      font-size: 11px; font-family: var(--mono); padding: 3px 8px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--accent);
+      font-weight: 600;
+    }
+    .brand p { margin: 6px 0 0; color: var(--muted); font-size: 14px; max-width: 640px; }
+    .links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px;
+      border-radius: 8px; border: 1px solid var(--border); background: var(--panel);
+      color: var(--text); font-size: 13px; font-weight: 500; cursor: pointer;
+      transition: border-color .15s, background .15s;
+    }
+    .btn:hover { border-color: var(--accent); background: var(--panel-2); text-decoration: none; }
+    .btn-primary {
+      background: linear-gradient(135deg, rgba(56,189,248,.22), rgba(129,140,248,.22));
+      border-color: rgba(56,189,248,.5);
+    }
+
+    .install-bar {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px 16px; margin-bottom: 22px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .tabs { display: flex; gap: 6px; }
+    .tab {
+      background: transparent; color: var(--muted); border: 1px solid var(--border);
+      padding: 5px 10px; border-radius: 6px; font-size: 12px; cursor: pointer;
+    }
+    .tab.active { color: var(--text); border-color: var(--accent); background: var(--panel-2); }
+    .cmd-box {
+      flex: 1 1 420px; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #080b10; border: 1px solid var(--border); border-radius: 8px;
+      padding: 8px 12px; font-family: var(--mono); font-size: 12.5px; color: #c7d6ec;
+      overflow-x: auto;
+    }
+    .cmd-box code { white-space: nowrap; }
+
+    .controls {
+      display: grid; grid-template-columns: 1fr auto auto; gap: 12px;
+      align-items: center; margin-bottom: 18px;
+    }
+    @media (max-width: 780px) { .controls { grid-template-columns: 1fr; } }
+    .search-input {
+      width: 100%; padding: 11px 14px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--panel); color: var(--text);
+      font-size: 14px; outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .vram-control {
+      display: flex; align-items: center; gap: 10px; background: var(--panel);
+      border: 1px solid var(--border); border-radius: 10px; padding: 8px 14px; font-size: 13px;
+    }
+    .vram-control strong { color: var(--accent); font-family: var(--mono); min-width: 54px; text-align: right; }
+    .vram-control input[type="range"] { accent-color: var(--accent); cursor: pointer; }
+    .filter-pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 9px 12px;
+      border-radius: 10px; border: 1px solid var(--border); background: var(--panel);
+      color: var(--muted); font-size: 13px; cursor: pointer; user-select: none;
+    }
+    .filter-pill.active { color: var(--text); border-color: var(--accent); background: var(--panel-2); }
+
+    .summary-strip {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+      gap: 8px; margin-bottom: 14px; color: var(--muted); font-size: 13px;
+    }
+
+    .grid { display: flex; flex-direction: column; gap: 14px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; transition: border-color .15s;
+    }
+    .card:hover { border-color: #364769; }
+    .card-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px;
+    }
+    .model-title { margin: 0; font-size: 18px; font-family: var(--mono); color: var(--text); }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; align-items: center; }
+    .pill {
+      font-size: 11.5px; font-family: var(--mono); padding: 2px 8px; border-radius: 6px;
+      background: var(--panel-2); border: 1px solid var(--border); color: var(--muted);
+    }
+    .pill.ok { color: var(--ok); border-color: rgba(52,211,153,.35); background: rgba(52,211,153,.08); }
+    .pill.warn { color: var(--warn); border-color: rgba(251,191,36,.35); background: rgba(251,191,36,.08); }
+    .pill.bad { color: var(--bad); border-color: rgba(248,113,113,.35); background: rgba(248,113,113,.08); }
+    .pill.vision { color: #c084fc; border-color: rgba(192,132,252,.35); background: rgba(192,132,252,.08); }
+
+    .quick-cmd {
+      margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+    }
+    .quick-cmd .cmd-box { flex: 1 1 360px; padding: 7px 11px; }
+
+    details { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+    summary {
+      cursor: pointer; color: var(--muted); font-size: 13px; font-weight: 500;
+      list-style: none; display: inline-flex; align-items: center; gap: 6px;
+    }
+    summary:hover { color: var(--text); }
+    table {
+      width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px;
+      font-family: var(--mono);
+    }
+    th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid rgba(37,48,71,.7); }
+    th { color: var(--muted); font-weight: 500; font-size: 11.5px; text-transform: uppercase; }
+    .copy-mini {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 6px; padding: 3px 8px; font-size: 11.5px; font-family: var(--sans);
+      cursor: pointer;
+    }
+    .copy-mini:hover { border-color: var(--accent); }
+    .crypto-box {
+      margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: #090d14;
+      border: 1px solid var(--border); font-family: var(--mono); font-size: 12px; color: var(--muted);
+      display: grid; gap: 4px; word-break: break-all;
+    }
+    .crypto-box span b { color: var(--text); font-weight: 500; }
+
+    .empty {
+      text-align: center; padding: 48px 20px; border: 1px dashed var(--border);
+      border-radius: 14px; background: rgba(18,23,34,.6);
+    }
+    .empty h2 { margin: 0 0 8px; font-size: 18px; }
+    .empty p { margin: 0 auto 14px; max-width: 560px; color: var(--muted); font-size: 14px; }
+    footer {
+      margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+      font-size: 12.5px; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="7" cy="7" r="1.4" fill="#c084fc"/>
+            <circle cx="13" cy="4.5" r="1.1" fill="#34d399"/>
+            <circle cx="18.5" cy="3.5" r="1.9" fill="#22d3ee"/>
+            <circle cx="24" cy="5" r="1.2" fill="#fbbf24"/>
+            <circle cx="29" cy="7.5" r="1.5" fill="#34d399"/>
+            <circle cx="3" cy="14" r="1.1" fill="#22d3ee"/>
+            <circle cx="33" cy="15" r="1.2" fill="#c084fc"/>
+            <circle cx="6.5" cy="26.5" r="1.2" fill="#34d399"/>
+            <circle cx="30" cy="27" r="1.3" fill="#22d3ee"/>
+            <path d="M5 20C5 12.8 10.8 8 18 8C25.2 8 31 12.8 31 20C31 21.6 29.7 22.5 28 22.5H8C6.3 22.5 5 21.6 5 20Z" fill="#34d399"/>
+            <circle cx="13" cy="14" r="2.2" fill="#eef6f2" fill-opacity="0.9"/>
+            <circle cx="22.5" cy="15.5" r="1.8" fill="#eef6f2" fill-opacity="0.85"/>
+            <rect x="12" y="22" width="12" height="9" rx="4" fill="#fef3c7"/>
+            <circle cx="15.5" cy="26.2" r="1.3" fill="#0f1716"/>
+            <circle cx="20.5" cy="26.2" r="1.3" fill="#0f1716"/>
+          </svg>
+          Spore Index <span class="badge">BEP-52 + Ed25519</span>
+        </h1>
+        <p>Seed open weights anywhere. Every release manifest is Ed25519-signed, bound to its BitTorrent v2 infohash, and runnable with one command on <code>llama-server</code>, <code>ik_llama</code>, or <code>strata</code>.</p>
+      </div>
+      <div class="links">
+        <a class="btn btn-primary" href="https://github.com/Ahkeylay/spore" target="_blank" rel="noopener">GitHub CLI</a>
+        <a class="btn" href="https://github.com/Ahkeylay/spore-index" target="_blank" rel="noopener">Submit Model PR</a>
+      </div>
+    </header>
+
+    <section class="install-bar">
+      <div class="tabs">
+        <button class="tab active" data-os="win">Windows</button>
+        <button class="tab" data-os="unix">Linux / macOS</button>
+        <button class="tab" data-os="seed">Seed Your LM Studio Cache</button>
+      </div>
+      <div class="cmd-box">
+        <code id="installCmd">irm https://raw.githubusercontent.com/Ahkeylay/spore/main/scripts/install.ps1 | iex</code>
+        <button class="copy-mini" id="copyInstall">Copy</button>
+      </div>
+    </section>
+
+    <section class="controls">
+      <input id="search" class="search-input" type="search" placeholder="Search models, publishers, or quants (e.g. qwen, deepseek, Q4_K_M, unsloth)..." />
+      <label class="vram-control" title="Filter and highlight quants that fit your GPU VRAM or Unified Memory">
+        <span>My VRAM</span>
+        <input id="vramSlider" type="range" min="4" max="192" step="2" value="24" />
+        <strong id="vramLabel">24 GB</strong>
+      </label>
+      <button id="fitsOnly" class="filter-pill" type="button">Fits my VRAM only</button>
+    </section>
+
+    <div class="summary-strip">
+      <span id="statusText">Loading verified manifests from index.json...</span>
+      <span>Tip: run <code>spore run &lt;org/model&gt;:auto</code> to auto-pick the best quant for your GPU.</span>
+    </div>
+
+    <main id="catalog" class="grid"></main>
+
+    <footer>
+      <span>Zero backend · Static GitHub Pages catalog backed by signed JSON manifests.</span>
+      <span>Help keep open weights fast: run <code>spore seed-cache --auto</code></span>
+    </footer>
+  </div>
+
+  <script>
+    const INSTALL_SNIPPETS = {
+      win: "irm https://raw.githubusercontent.com/Ahkeylay/spore/main/scripts/install.ps1 | iex",
+      unix: "curl -fsSL https://raw.githubusercontent.com/Ahkeylay/spore/main/scripts/install.sh | sh",
+      seed: "spore seed-cache --auto --max-upload 2048"
+    };
+
+    const installCmd = document.getElementById("installCmd");
+    const copyInstall = document.getElementById("copyInstall");
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        installCmd.textContent = INSTALL_SNIPPETS[btn.dataset.os];
+      });
+    });
+    copyInstall.addEventListener("click", () => copyText(installCmd.textContent, copyInstall));
+
+    let allModels = [];
+    let fitsOnly = false;
+    const searchEl = document.getElementById("search");
+    const vramEl = document.getElementById("vramSlider");
+    const vramLabel = document.getElementById("vramLabel");
+    const fitsBtn = document.getElementById("fitsOnly");
+    const catalogEl = document.getElementById("catalog");
+    const statusEl = document.getElementById("statusText");
+
+    searchEl.addEventListener("input", render);
+    vramEl.addEventListener("input", () => {
+      vramLabel.textContent = `${vramEl.value} GB`;
+      render();
+    });
+    fitsBtn.addEventListener("click", () => {
+      fitsOnly = !fitsOnly;
+      fitsBtn.classList.toggle("active", fitsOnly);
+      render();
+    });
+
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = orig; }, 1200);
+      });
+    }
+
+    function fmtBytes(b) {
+      if (!b) return "0 B";
+      const gb = b / (1024 ** 3);
+      if (gb >= 1) return gb.toFixed(2) + " GB";
+      const mb = b / (1024 ** 2);
+      if (mb >= 1) return mb.toFixed(1) + " MB";
+      const kb = b / 1024;
+      if (kb >= 1) return kb.toFixed(1) + " KB";
+      return b + " B";
+    }
+
+    function pickBestQuant(quants, vramGB) {
+      if (!quants || !quants.length) return null;
+      const budget = vramGB * 0.92;
+      const fits = quants.filter(q => (q.approx_vram_gb || 0) <= budget);
+      if (fits.length) {
+        return fits.sort((a, b) => (b.total_bytes || 0) - (a.total_bytes || 0))[0];
+      }
+      return [...quants].sort((a, b) => (a.total_bytes || 0) - (b.total_bytes || 0))[0];
+    }
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    }
+
+    function render() {
+      const q = searchEl.value.trim().toLowerCase();
+      const vramGB = Number(vramEl.value);
+      const budget = vramGB * 0.92;
+
+      const filtered = allModels.filter(item => {
+        const p = item.manifest.payload || {};
+        const quants = p.quants || [];
+        if (fitsOnly && !quants.some(x => (x.approx_vram_gb || 0) <= budget)) {
+          return false;
+        }
+        if (!q) return true;
+        const hay = [
+          p.model_id,
+          item.manifest.publisher,
+          ...quants.map(x => x.quant)
+        ].join(" ").toLowerCase();
+        return q.split(/\s+/).every(tok => hay.includes(tok));
+      });
+
+      statusEl.textContent = `Showing ${filtered.length} of ${allModels.length} signed model(s) · Target VRAM: ${vramGB} GB`;
+
+      if (!allModels.length) {
+        catalogEl.innerHTML = `
+          <div class="empty">
+            <h2>No models published in index.json yet</h2>
+            <p>This static catalog automatically renders every Ed25519-signed manifest listed in <code>index.json</code>. Mint a model with <code>scripts/mint-to-index.ps1</code> or <code>spore mint --from-hf</code> and push to populate the catalog.</p>
+            <code style="font-family:var(--mono);font-size:12.5px;color:var(--accent)">spore mint --from-hf org/model --key publisher.pem</code>
+          </div>`;
+        return;
+      }
+
+      if (!filtered.length) {
+        catalogEl.innerHTML = `<div class="empty"><h2>No matching models</h2><p>Try widening your search query or increasing the VRAM slider.</p></div>`;
+        return;
+      }
+
+      catalogEl.innerHTML = filtered.map((item, idx) => {
+        const m = item.manifest;
+        const p = m.payload || {};
+        const quants = p.quants || [];
+        const best = pickBestQuant(quants, vramGB);
+        const bestFits = best && (best.approx_vram_gb || 0) <= budget;
+        const mmprojs = (p.files || []).filter(f => f.is_mmproj);
+        const docs = (p.files || []).filter(f => f.is_doc);
+        const runCmd = best ? `spore run ${p.model_id}:${best.quant}` : `spore run ${p.model_id}:auto`;
+        const autoCmd = `spore run ${p.model_id}:auto`;
+        const readmeCmd = `spore info ${p.model_id} --readme`;
+
+        const quantRows = quants.map(x => {
+          const isBest = best && x.quant === best.quant;
+          const fits = (x.approx_vram_gb || 0) <= budget;
+          const badge = isBest
+            ? `<span class="pill ${fits ? "ok" : "warn"}">★ ${fits ? "best fit" : "smallest"}</span>`
+            : (fits ? `<span class="pill ok">fits</span>` : `<span class="pill bad">exceeds</span>`);
+          const qCmd = `spore run ${p.model_id}:${x.quant}`;
+          return `
+            <tr>
+              <td>${esc(x.quant)}</td>
+              <td>${(x.files || []).length}</td>
+              <td>${fmtBytes(x.total_bytes)}</td>
+              <td>~${Number(x.approx_vram_gb || 0).toFixed(1)} GB</td>
+              <td>${badge}</td>
+              <td><button class="copy-mini" data-copy="${esc(qCmd)}">Copy run</button></td>
+            </tr>`;
+        }).join("");
+
+        return `
+          <article class="card">
+            <div class="card-top">
+              <div>
+                <h2 class="model-title">${esc(p.model_id)}</h2>
+                <div class="meta-row">
+                  ${m.publisher ? `<span class="pill">by ${esc(m.publisher)}</span>` : ""}
+                  <span class="pill">${quants.length} quant(s)</span>
+                  ${best ? `<span class="pill ${bestFits ? "ok" : "warn"}">★ ${esc(best.quant)} (~${Number(best.approx_vram_gb || 0).toFixed(1)} GB VRAM)</span>` : ""}
+                  ${mmprojs.length ? `<span class="pill vision">vision mmproj</span>` : ""}
+                  ${docs.length ? `<span class="pill">${docs.length} release doc(s)</span>` : ""}
+                  ${p.created_at ? `<span class="pill">${esc(p.created_at.slice(0, 10))}</span>` : ""}
+                </div>
+              </div>
+              <div class="links">
+                <button class="btn" data-copy="${esc(readmeCmd)}">Copy --readme</button>
+                <a class="btn" href="${esc(item.manifestHref)}" target="_blank" rel="noopener">Manifest JSON</a>
+              </div>
+            </div>
+
+            <div class="quick-cmd">
+              <div class="cmd-box">
+                <code>${esc(runCmd)}</code>
+                <button class="copy-mini" data-copy="${esc(runCmd)}">Copy</button>
+              </div>
+              <button class="btn" data-copy="${esc(autoCmd)}" title="Auto-detect GPU VRAM locally">Copy :auto</button>
+            </div>
+
+            <details>
+              <summary>Inspect quants, Ed25519 key &amp; BEP-52 hashes ▾</summary>
+              <table>
+                <thead>
+                  <tr><th>Quant</th><th>Shards</th><th>Size</th><th>Est. VRAM</th><th>Fit (${vramGB} GB)</th><th></th></tr>
+                </thead>
+                <tbody>${quantRows}</tbody>
+              </table>
+              <div class="crypto-box">
+                <span><b>Ed25519 PubKey:</b> ${esc(m.pubkey_ed25519)} <button class="copy-mini" data-copy="${esc(m.pubkey_ed25519)}">Copy</button></span>
+                <span><b>InfoHash v2:</b> ${esc(p.infohash_v2)}</span>
+                <span><b>InfoHash v1:</b> ${esc(p.infohash_v1)}</span>
+                ${docs.length ? `<span><b>Release Docs:</b> ${docs.map(d => esc(d.path)).join(", ")}</span>` : ""}
+                ${mmprojs.length ? `<span><b>MMProj Adapters:</b> ${mmprojs.map(d => esc(d.path)).join(", ")}</span>` : ""}
+              </div>
+            </details>
+          </article>`;
+      }).join("");
+
+      catalogEl.querySelectorAll("[data-copy]").forEach(btn => {
+        btn.addEventListener("click", () => copyText(btn.dataset.copy, btn));
+      });
+    }
+
+    async function loadCatalog() {
+      try {
+        const res = await fetch("./index.json", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const idx = await res.json();
+        const paths = [...(idx.manifests || []), ...(idx.files || [])];
+        const loaded = await Promise.all(paths.map(async raw => {
+          const rel = raw.replace(/^\/+/, "");
+          const href = rel.startsWith("http") ? rel : `./${rel}`;
+          let r = await fetch(href);
+          if (!r.ok && !rel.startsWith("manifests/") && !rel.startsWith("http")) {
+            r = await fetch(`./manifests/${rel}`);
+          }
+          if (!r.ok) return null;
+          const manifest = await r.json();
+          return { manifest, manifestHref: href };
+        }));
+        allModels = loaded.filter(Boolean).sort((a, b) =>
+          (a.manifest.payload?.model_id || "").localeCompare(b.manifest.payload?.model_id || "")
+        );
+        render();
+      } catch (err) {
+        statusEl.textContent = "Could not load index.json (" + err.message + ")";
+        render();
+      }
+    }
+
+    loadCatalog();
+  </script>
+</body>
+</html>
