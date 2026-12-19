@@ -1,0 +1,395 @@
+{
+  "payload": {
+    "schema": "spore/manifest/v1",
+    "model_id": "audio-cpp/audio.cpp-gguf",
+    "created_at": "2026-12-19T12:09:02Z",
+    "infohash_v1": "19aea035eb3edbaeac12eaf04c9b1443dab2361d",
+    "infohash_v2": "ebdd9a49afe8377397df0666864f85901acbc84341afd8e523c02082f02f915a",
+    "piece_length": 1048576,
+    "magnet": "magnet:?xt=urn:btih:19aea035eb3edbaeac12eaf04c9b1443dab2361d\u0026xt=urn:btmh:1220ebdd9a49afe8377397df0666864f85901acbc84341afd8e523c02082f02f915a\u0026dn=audio.cpp-gguf\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026ws=https%3A%2F%2Fhuggingface.co%2Faudio-cpp%2Faudio.cpp-gguf%2Fresolve%2Fmain%2F",
+    "webseeds": [
+      "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/main/"
+    ],
+    "trackers": [
+      "udp://tracker.opentrackr.org:1337/announce",
+      "udp://open.stealth.si:80/announce",
+      "udp://tracker.torrent.eu.org:451/announce"
+    ],
+    "files": [
+      {
+        "path": "AST-AudioSet-GGUF/README.md",
+        "size": 826,
+        "sha256": "9ff4d92de30828c184ed14643f6bd9bdbc92398d14cc5e496b4281dbf692a0bb",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Canary-180M-Flash-GGUF/README.md",
+        "size": 1590,
+        "sha256": "939885640c0b8f321822ba844207daf8324e67774ea326a27d7016c480b14c32",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "CrisperWhisper2.0-GGUF/README.md",
+        "size": 3829,
+        "sha256": "78ee08498ca489572f20661da2c0b7cd8defec02dbb3a0be8c98678c43edc7d9",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Fun-ASR-Nano-2512-GGUF/README.md",
+        "size": 2296,
+        "sha256": "5b8174dd691c0c7281a5431f78bc0fe9323248c75f6223656040418b90e35670",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-ar/README.md",
+        "size": 2178,
+        "sha256": "7b6ab4b6f8001b96e7309d7dc357f4d53fa5a8d27082904d8bf473598caadb7a",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-fi/README.md",
+        "size": 2144,
+        "sha256": "eee7a9a44543301dbe4904bc53295e0fa93e2fb0be7607ca1944b2379bd5905e",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-fr/README.md",
+        "size": 2153,
+        "sha256": "b1ec3e7072873e7f16dc606cf682121b7bd332e2d3f02dec5691a45ce0d88d77",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-hi/README.md",
+        "size": 2215,
+        "sha256": "d2d06dfbd8b5e6346e282a7f693455a90480b74497207e1113f36efbb2d86050",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-it/README.md",
+        "size": 2151,
+        "sha256": "682a32bef323cacfb6ca6abde1db4b1625725a6b40bdb0c50f5bab4a295e0dd0",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-ja/README.md",
+        "size": 2171,
+        "sha256": "edf0a1d84462b43d302f4d459c07d8c9a4dd00c11f8add0dfda0e453be1307e3",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-ko/README.md",
+        "size": 2167,
+        "sha256": "acc507c4574b4f5092c8287db1f8e03baf3d910771f11ae64b44e9f31a78ace9",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-multilingual/README.md",
+        "size": 2256,
+        "sha256": "13e3cbf93f66e18a654cc903a1edfbb95dec55c797dd97fa36d024cc67923f45",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-nl/README.md",
+        "size": 2147,
+        "sha256": "af262e5563465ccb9bc795c8dc1baa411eaa092ff9f628db30b98e61702f74e8",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-no/README.md",
+        "size": 2150,
+        "sha256": "4534d1b9ff18aade75937445df2ed313e1b9c0b6f452256ac7453d7b496522bd",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-pl/README.md",
+        "size": 2147,
+        "sha256": "6c78eade639b02e45e30cf3d55f1d625962abb0fa611394f03a88d7c3e53833d",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/40m-sv/README.md",
+        "size": 2149,
+        "sha256": "0e0835b3936019149edbb1ece19073e5578e78351aa87eaec9481cf9477d9155",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Gradium-Phonon-GGUF/README.md",
+        "size": 1431,
+        "sha256": "7a4dfaad4eb3a60966809ddf6e5005496452fcdf364ad67b6458416a1cc1c7d5",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Haas-ja-v1.0-GGUF/README.md",
+        "size": 1906,
+        "sha256": "264bc2654e93d7ae6ce91b2268d6bd0e237b7a4ecb535f702ca5dd89ec97901a",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Hviske-v6-GGUF/README.md",
+        "size": 6929,
+        "sha256": "96d4ddf4f82f951c96a613adc1976aaad2039643c85be28a80c0bca139c83070",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Irodori-TTS-v4-Small-GGUF/README.md",
+        "size": 1783,
+        "sha256": "8a8abbc22add899fc754bf409ced47baaf3167a52c58c505c7faa6f0413700f1",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "KittenTTS-GGUF/README.md",
+        "size": 979,
+        "sha256": "a352ae26bd8e8aa04df8bbb0cdc5d497b85a1c4047830fcf66db6e0a5d825440",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "KugelAudio-0-Open-GGUF/README.md",
+        "size": 1377,
+        "sha256": "7f3f6a5ffb05c33892a9b90d967fbb6ac68fb6de0d322d8609db42b56b0744fc",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "MOSS-SoundEffect-v2-GGUF/README.md",
+        "size": 2633,
+        "sha256": "3a4db494a4a3d877044579e5856ea461d00e4dd324d71accdac456db8fc20f03",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "MOSS-Transcribe-Diarize-GGUF/README.md",
+        "size": 3820,
+        "sha256": "3b3b96aca413514c117b589728496f01e9de010920baf6afc2ce6ea040bf2f40",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Maya1-GGUF/README.md",
+        "size": 1580,
+        "sha256": "db4a96a17a2ff750633e8fad7c7e9e877ec90b4e252f2d1c71b023d8b21481e6",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "MossFormer2-GGUF/README.md",
+        "size": 4940,
+        "sha256": "7b24359cd48e0bc47744d952dfd1b0f2cd35632ba53804d1cfef1f6ef2128306",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "MuLaCover-GGUF/README.md",
+        "size": 3278,
+        "sha256": "7b6a2f6874dcc4a1bb5c5a33855ace7cfa67032e99769935f33c476785766fce",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Niagara-ASR-GGUF/README.md",
+        "size": 1427,
+        "sha256": "b7287ab29e7adf87af96dba6fb60e82132fcbde9e541aa5138eb28517732dc90",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "OWSM-CTC-GGUF/README.md",
+        "size": 3999,
+        "sha256": "c632d3d2b98d30c97c4afbcb551e1d599211bc74dc2b5ff4443f900f23fef2f7",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "OWSM-GGUF/README.md",
+        "size": 8955,
+        "sha256": "2a82f987ffa2c9a87f19c1585794cd5cef3965056f0cef790c899496f324697d",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "OpenWakeWord-GGUF/README.md",
+        "size": 2155,
+        "sha256": "658109f890493181b8b0934f62347272dd8b09cf56599ea8f3227200743763c4",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Orukeet-GGUF/README.md",
+        "size": 2081,
+        "sha256": "315ca58d43d8c9380b68aa7509c3ef0d67b171e629da2f182c78b067d4896fa9",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Piper-TTS-GGUF/README.md",
+        "size": 667,
+        "sha256": "3b91d78899e6831158f6b77e93651ee5d99011a0c9ac6451dbfeec881326ddc4",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Plapre-3-GGUF/README.md",
+        "size": 5305,
+        "sha256": "a35405bd4be744681e4d1663ae620cb10a372982bb40cc79f3ceae0e6871474f",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "PocketTTS-Small-GGUF/README.md",
+        "size": 2897,
+        "sha256": "37a8c51f86542d57ef1b54bd64edfcb2f9e91cadcdc4cfd7514b69aa839eec7a",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "README.md",
+        "size": 16483,
+        "sha256": "32cf5c1d28f29bb40436333eaedd2bdf5269d92a3702847ff9ef6787f1dcac92",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Samsone-GGUF/README.md",
+        "size": 1142,
+        "sha256": "472c8222b4927b8ce18923842c07bc0567dc35aa011b34086eb49e1c06af4a76",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "TF-GridNet-GGUF/README.md",
+        "size": 3419,
+        "sha256": "f045c5f4ac64b61ce35f2685f3225a915d4949cc245c481b645b8013a8f25863",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Voxtral-4B-TTS-2603-GGUF/README.md",
+        "size": 7504,
+        "sha256": "2c63f75784eddcc63d73bfc867e37402429250b2f4bf7b80344998654b3f7472",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "Voxtral-Mini-4B-Realtime-2602-GGUF/README.md",
+        "size": 5875,
+        "sha256": "5f7df695bc713ebd5bbae5b5c15bcf04070a9bea2cda556dc565b005e4a948a5",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "YingMusic-Singer-Plus-GGUF/README.md",
+        "size": 6804,
+        "sha256": "3bfb7a928fb52dc9f86593cf996b27076d06fdcee56bed093311ad538313fa4d",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      }
+    ],
+    "quants": null
+  },
+  "pubkey_ed25519": "5r0gccMYiAJlctTVAVO7qdNYvm47L+KgIlA+vZ49QT8=",
+  "signature": "f25kguDXMngSLe0lkVaCj9Rh+berSoh1xL4sEbUq1ldue2Ab8BuNIlyYg9iQpjVCy9+4a6H+vpE/X6CSeWouBA==",
+  "pubkey_mldsa65": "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",
+  "signature_mldsa65": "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"
+}

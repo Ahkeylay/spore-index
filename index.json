@@ -1,1 +1,5 @@
-{"manifests": []}
+[
+  "unsloth__Qwen4-35B-A3B-GGUF.manifest.json",
+  "audio-cpp__audio.cpp-gguf.manifest.json",
+  "unsloth__Qwen3.8-Flash-Next-GGUF.manifest.json"
+]
