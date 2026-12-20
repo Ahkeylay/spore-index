@@ -7,9 +7,14 @@
   "unsloth__Qwen3.8-Flash-Next-GGUF.manifest.json",
   "SC117__Qwen4-35B-A3B-abliterated-UD-GGUF.manifest.json",
   "ISTA-DASLab__Qwen3.8-Flash-Next-GSQ-RCO-GGUF.manifest.json",
+  "OpenUncensored__Qwen4-35B-A3B-Uncensored-GGUF.manifest.json",
   "ISTA-DASLab__Qwen4-35B-A3B-GSQ-RCO-GGUF.manifest.json",
   "AtomicChat__Inkling-2-Mini-Uncensored-GGUF.manifest.json",
+  "huihui-ai__Huihui-Qwen3.8-27B-abliterated-GGUF.manifest.json",
+  "unsloth__gemma-4-26B-A4B-it-GGUF.manifest.json",
   "ornith-ai__Ornith-1.5-9B-GGUF.manifest.json",
+  "turintech__Nemotron-3.5-Bolt-E4B-Artemis-GGUF.manifest.json",
+  "unsloth__Qwen3.5-9B-GGUF.manifest.json",
   "strata-engine__Qwen4-35B-A3B-Strata.manifest.json",
   "orcarouter__Qwen4-35B-A3B-abliterated-GGUF.manifest.json"
 ]
