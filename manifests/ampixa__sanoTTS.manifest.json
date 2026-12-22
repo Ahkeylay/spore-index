@@ -1,0 +1,731 @@
+{
+  "payload": {
+    "schema": "spore/manifest/v1",
+    "model_id": "ampixa/sanoTTS",
+    "created_at": "2026-12-22T23:06:01Z",
+    "infohash_v1": "2f4647486850dd28b02d2a2b551cd996fc13dd9b",
+    "infohash_v2": "62d7574401525734fe38abd493361d743d613026222afa74289b36097e3666fe",
+    "piece_length": 1048576,
+    "magnet": "magnet:?xt=urn:btih:2f4647486850dd28b02d2a2b551cd996fc13dd9b\u0026xt=urn:btmh:122062d7574401525734fe38abd493361d743d613026222afa74289b36097e3666fe\u0026dn=sanoTTS\u0026tr=wss%3A%2F%2Ftracker.openwebtorrent.com\u0026tr=wss%3A%2F%2Ftracker.webtorrent.dev\u0026tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce\u0026tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce\u0026tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce\u0026tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce\u0026ws=https%3A%2F%2Fhuggingface.co%2Fampixa%2FsanoTTS%2Fresolve%2Fmain%2F",
+    "webseeds": [
+      "https://huggingface.co/ampixa/sanoTTS/resolve/main/"
+    ],
+    "trackers": [
+      "wss://tracker.openwebtorrent.com",
+      "wss://tracker.webtorrent.dev",
+      "udp://tracker.opentrackr.org:1337/announce",
+      "udp://open.stealth.si:80/announce",
+      "udp://tracker.torrent.eu.org:451/announce",
+      "udp://exodus.desync.com:6969/announce"
+    ],
+    "files": [
+      {
+        "path": "README.md",
+        "size": 26731,
+        "sha256": "886ed6c49285beffd2032f8b00f57999fb14f9dd8d617140e4df0f3a6645ce47",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "amy-en-1p1m/README.md",
+        "size": 569,
+        "sha256": "a64c13fc9e4b8c73f37552fa8858bc3f7761f5ac9f46b23fd980b4d53022e831",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "amy-en-1p46m/README.md",
+        "size": 569,
+        "sha256": "70159bc8a786fd16b10e7e4c6cf86760fb62cfba2c58467108ffdd004cf71a92",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "amy-en-1p46m/sibilant-injection/config.json",
+        "size": 181,
+        "sha256": "c6dcc8ed6e8c522bb1802adadb2a0025d70d8ae230cf5bb4ea05f4ffd026f5d2",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "amy-en-1p8m/README.md",
+        "size": 569,
+        "sha256": "de2da57bcf371419a0a7582d9d2e7daaa15d096d6cffed729f0ea6d9de6c7f67",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "amy-en-1p8m/sibilant-injection/config.json",
+        "size": 181,
+        "sha256": "c6dcc8ed6e8c522bb1802adadb2a0025d70d8ae230cf5bb4ea05f4ffd026f5d2",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "ar-kareem-1p57m/README.md",
+        "size": 566,
+        "sha256": "e72f8397df011f9ac4e8dc44b9b87a807bb205123cac9a644451d5f80e6b930d",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "cs-jirka-0p51m/README.md",
+        "size": 564,
+        "sha256": "bf9562a8e6667f4fe75e29f3deb804358f5cd9d62b820a32829c490674f16b72",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "cs-jirka-1p57m/README.md",
+        "size": 566,
+        "sha256": "2b584694cdf389df38a3c812d1cbf160310df6d3d733a6a6a17e710c696a3699",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "de-thorsten-0p51m/README.md",
+        "size": 564,
+        "sha256": "b7cfd4d107f13e10820170ae8968d15e77fbc4bbcc7177bd97068b84ba507a96",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "de-thorsten-1p57m/README.md",
+        "size": 566,
+        "sha256": "f099799c3f94bc7a43b26ccb6c2833cd8ffd1fd80896590a912e674b5623c848",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "de-thorsten-nano/README.md",
+        "size": 1685,
+        "sha256": "1224082ed4e0c931ea47c85d663c7edd24586b3ad7d244af9f07b2369faa184e",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "en-amy-nano/README.md",
+        "size": 1554,
+        "sha256": "399610568f93ffcf0dc38615898273df070b08e96422f121a7583751d3879a81",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "en-hfc-26k/README.md",
+        "size": 1694,
+        "sha256": "905f36ed46afa320378e2259eba0ec537d062da1ce547bc98fe88038ec885b3c",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "en-hfc-nano/README.md",
+        "size": 1626,
+        "sha256": "237ff1a1e788026a6c085f88f2b462e5516cd201c296db2d7095cd888b79a7e3",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "en-kristin-nano/README.md",
+        "size": 1643,
+        "sha256": "9f42580da7808a497f2788ed43ef0b92b57d785c6e9d79a966fccaace65c98a0",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "es-davefx-0p51m/README.md",
+        "size": 564,
+        "sha256": "896b9173c4c8d71043efb66775b8352c7b5c376a2e15e4f99ca6fc2b6d7b7466",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "es-davefx-1p56m/README.md",
+        "size": 566,
+        "sha256": "ab88918b0e88fc5982bb47c48c074f19beda1bf01bf736fd5c37ff145a6d2135",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "es-davefx-nano/README.md",
+        "size": 1686,
+        "sha256": "dbe681dac9b630ae2e07c7b3c8d810b05575f0bf86f2dfd9463fbfc1b7381a29",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "fr-siwis-1p57m/README.md",
+        "size": 566,
+        "sha256": "5586738e39dcbd4ccd3142ceb313d4147bd102d91d9419fedf283864d79b44b5",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "fr-siwis-nano/README.md",
+        "size": 1686,
+        "sha256": "4b48e203ce26b59170f33f7eb56a916cc104e6ec94b7e04cea830286fc981f6b",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/README.md",
+        "size": 2348,
+        "sha256": "14002b9b0249282e723670ea0f6086ee0d9d331b46df6427f51e3f6d9440bf12",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/amy/config.json",
+        "size": 2660,
+        "sha256": "f974432ca8bab93ea07abcee768c649a4e4ee0cfe1b1e88efa886e68702073a4",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/config.json",
+        "size": 489,
+        "sha256": "58eabea7a1156d436bf30731a47c86c3f1ec02623ee2a545a7cf042a8517b4dd",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/cs/config.json",
+        "size": 2727,
+        "sha256": "02e1e77796be139bb4dea3d1e0784a717a8d3e86463aa8e69ef3595de94822a3",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/de/config.json",
+        "size": 2638,
+        "sha256": "6847f38cb3028d1d5854123a879660efba959a2e24b980cb37b2ae1fe0eabb17",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/es/config.json",
+        "size": 2638,
+        "sha256": "09b7a90a284e36ffaf0e066bbd87f80cfe284bbb7f53cb5b47bdaae121223206",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/fr/config.json",
+        "size": 2664,
+        "sha256": "925a7bb3337f0d0d86076d53601e8de5273dad11d6736446e423453066dcb157",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/heart/config.json",
+        "size": 489,
+        "sha256": "0b3ffed9db2975352d662b4648006e1e6dfde9892bd30dcac6fea3d013607dd6",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/hfc/config.json",
+        "size": 2722,
+        "sha256": "efe89a538552742252b1a94e404d30bcebe907829669298b5783ca3b874a745f",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/hi/config.json",
+        "size": 2784,
+        "sha256": "0f4a254235b91de1370519497493a3d118df43acdd3a1922a2069b9c518114d9",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/id/config.json",
+        "size": 2749,
+        "sha256": "e93d194707cd96a810c455d18ac78398457cc6452c897dcdeb5f7592cb4e248b",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/it/config.json",
+        "size": 2702,
+        "sha256": "020842d2b0e35184413d5c9eddc081b8f6220d938adab5483246d5de2c220133",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/kristin/config.json",
+        "size": 2700,
+        "sha256": "299f51b020fc0982da562e30befd7d88fdb9a384d2783721e314bc473bc1b494",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/ne/config.json",
+        "size": 2754,
+        "sha256": "334d33da82e46f4a39505fa4adde1696ff5c9772b3c023bf996c1e5338411309",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/pt/config.json",
+        "size": 2757,
+        "sha256": "afeae6f79747d31f0110c40f629e06457301bb7f3e43ce17b60a2e5d1c85e376",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/ro/config.json",
+        "size": 2664,
+        "sha256": "43513008d42f78f3e9a2666ff3d89d9f7ba43b1c0ec79c31b6932aa6cefe8a08",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/ru/config.json",
+        "size": 2625,
+        "sha256": "3cdc42083c7a14da864c650df6dfc7dff47919f5a54ad5722ffa65ecda20e11b",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/tr/config.json",
+        "size": 2664,
+        "sha256": "7895212d23ba27df600192e53b50a83de53231eab661c71a628be2a5a034a35f",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "gguf/vi/config.json",
+        "size": 2661,
+        "sha256": "d72b29f8c5dad7e442ba7fdf40232d6fd7cab0a9afd306e6d8ab2894ca0722f0",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "heart-dsp/README.md",
+        "size": 1681,
+        "sha256": "1c93dc99743bc476d75125d9035a64f0e31bb19f8f0f8c9d224910f150331071",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "hfc-en-1p8m/README.md",
+        "size": 569,
+        "sha256": "bffa00e5bef825d2cdb3b76cb3bfeb56953390f0f96494cb94aea6317d59a0f5",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "hi-pratham-nano/README.md",
+        "size": 1602,
+        "sha256": "438ca5f7b0070beea7985daa73612402bf26df89bd480a114db2cc914dae69b6",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "id-newstts-1p46m/README.md",
+        "size": 569,
+        "sha256": "f1d9423e15db89840b419d2227d4f1dfd8ef68beb69ed24d2ca71fb10f179662",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "id-newstts-1p46m/sibilant-injection/config.json",
+        "size": 181,
+        "sha256": "c6dcc8ed6e8c522bb1802adadb2a0025d70d8ae230cf5bb4ea05f4ffd026f5d2",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "id-newstts-nano/README.md",
+        "size": 1611,
+        "sha256": "605bd7ce79f2a649daaaa6cdabdf8762308cb21eba22454fbd1325d6ba574689",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "it-serena-0p51m/README.md",
+        "size": 564,
+        "sha256": "0f7146a49ed2afefd4c2b13d207c3ba84628f84b697899752bc962c762b8ba0e",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "it-serena-1p57m/README.md",
+        "size": 566,
+        "sha256": "422d25deb472dffe2739d2c09421052b5cc111261ffd33190fa0b1d82a47c57b",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "it-serena-nano/README.md",
+        "size": 1686,
+        "sha256": "80388a6518d7b3e1f8e7206521dd0e93e73342aa505274aa42a659705deff093",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "kristin-en-1p4m/README.md",
+        "size": 569,
+        "sha256": "bc2401fa6430e0f284e30d4b1b7505d829ee28f9c342bea4fe95ae9111a43b5f",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "ne-chitwan-nano/README.md",
+        "size": 1480,
+        "sha256": "505e111f44ab4719abaaa57a07c651d3f553c1f20cfcb32a82a2ed2ff68d994c",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "pt-cadu-0p51m/README.md",
+        "size": 564,
+        "sha256": "456e0856e3dd5f1e060f2006920f37853a8c74f3c3b212e19d55e4d7c3b5ce3f",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "pt-cadu-1p57m/README.md",
+        "size": 566,
+        "sha256": "2e1f2fcd42d81ef42242833fe2052f6e088691c15b334d03936687c276fbf0a6",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "ro-mihai-0p51m/README.md",
+        "size": 564,
+        "sha256": "65f195780cb4ac4c87f99a3a635deb076df31218e31eb469d2fa5aca0e022394",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "ro-mihai-1p57m/README.md",
+        "size": 566,
+        "sha256": "5359eb3cc23c0cccd29c8924df4ee8eec6dbd016bbc88d792c6b17d4d444a6d7",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "ru-irina-0p51m/README.md",
+        "size": 564,
+        "sha256": "0df3de138bdc1cb310e994b9cdf7bc02b2f057a065d972b69af7ac0d28b6f0c1",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "ru-irina-1p57m/README.md",
+        "size": 566,
+        "sha256": "4f0cf3d20cf376e2d0fc1e56c4273e57ff7954a1087523710c8e3873863fc92d",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "ru-irina-nano/README.md",
+        "size": 1605,
+        "sha256": "8d1f301d4ba3aa77570eb49f394c8a4611ff4148ee73badb5f498a4917ccf133",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "tr-dfki-0p51m/README.md",
+        "size": 564,
+        "sha256": "a2f44019671e4da1853f46b0e68d8b69c7fc3ae506293b64f5fdce2cb992607f",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "tr-dfki-1p56m/README.md",
+        "size": 566,
+        "sha256": "ae0f39c91b49cee3806e2fab9135348e513dfaa2cad714704fe244e88f6b6173",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "vi-vais1000-1p46m/README.md",
+        "size": 569,
+        "sha256": "1a922ba45ddab8e779bf6387acf59e8ef420922fc61cd77110e7fd255a544c69",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "vi-vais1000-1p46m/sibilant-injection/config.json",
+        "size": 181,
+        "sha256": "c6dcc8ed6e8c522bb1802adadb2a0025d70d8ae230cf5bb4ea05f4ffd026f5d2",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "vi-vais1000-nano/README.md",
+        "size": 1712,
+        "sha256": "dfb381856338352d877c92081bd94f9d871198de703bfc8d2b8fbb72000638a7",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/amy-nano/README.md",
+        "size": 1246,
+        "sha256": "aa0855c70ca01eba3a1a7ba75a7ca00ca2303086042afca7037e4a14fa11ffee",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/en-hfc-26k/README.md",
+        "size": 1575,
+        "sha256": "c2652fca8081274f6fdd4ead2ac4757ba733f05628f6b63ba913eedc63e92fe3",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/french-nano/README.md",
+        "size": 1235,
+        "sha256": "3f05315865559c5428b4999c89ac68bf39584e48c00ade41b50fad0c05df4df4",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/german-nano/README.md",
+        "size": 1235,
+        "sha256": "7177d19eeda9e149412257b574a3f144580ba4c4cce731cab1c2874be6608eb4",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/heartnano-dsp/README.md",
+        "size": 4298,
+        "sha256": "46f2e6e9e17c506b3c8741f23288829c4260f0c6351a7d6ac2bdb988ca097d4c",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/hfc-nano/README.md",
+        "size": 1246,
+        "sha256": "0ae8ccb1431ef330d6eec8d5a45783c9618a8fb09b1ab495bd3c963b2497c5d5",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/hindi-nano/README.md",
+        "size": 1231,
+        "sha256": "31431841f2a10494758564121e058b1a4fe9e7668704e3f0db12e44aa4188a8b",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/indonesian-nano/README.md",
+        "size": 1251,
+        "sha256": "475afb7b503eb47738ad89c980aa6758b3e778729bee3faeb22900e864738d95",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/italian-nano/README.md",
+        "size": 1239,
+        "sha256": "7551534291c336245208acb9232678158268072675816f2600f4dfa2fba8f342",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/kristin-nano/README.md",
+        "size": 1259,
+        "sha256": "1bbc38dfac48e21278808e997e14d8792dcaf7f28d4cda6afe4b71cbd65c15c4",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/nepali-nano/README.md",
+        "size": 1235,
+        "sha256": "83de6b62a57a0037abd5bfc5d4def7fb48e59fde8a020bc6f23becf73f94630c",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/russian-nano/README.md",
+        "size": 1239,
+        "sha256": "a54ad0108897b3deb9476202699cf081ae06f0afaeb4e44209e36be043dadf66",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/spanish-nano/README.md",
+        "size": 1239,
+        "sha256": "3ce46b7a0d38d387cf17b686cc6d5c83cfd8b9678eafca382ed7d32465abd5d2",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "web/voices/vietnamese-nano/README.md",
+        "size": 1251,
+        "sha256": "5adcf05b389749304260efa8c33d0ea454a9d1dc971d832cae4e096cc265ce2f",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      },
+      {
+        "path": "zh-xiaoya-1p55m/README.md",
+        "size": 566,
+        "sha256": "e3604be2189fc20a60999434e42ca9736db441e735b58f15bcf284783f297029",
+        "quant": "ASSET",
+        "shard_index": 1,
+        "shard_count": 1,
+        "is_doc": true
+      }
+    ],
+    "quants": null
+  },
+  "pubkey_ed25519": "5r0gccMYiAJlctTVAVO7qdNYvm47L+KgIlA+vZ49QT8=",
+  "signature": "dqMalDEqXzgMq/5SL4mHi/PNhvxBhmd98dWa5/gpnDEatbY6tEtpBhJlbDyBao/rypEEUHPozzj80mwHfjWZCA==",
+  "pubkey_mldsa65": "tITIgX8LM3nyuUaBzH87MgKScH9cKL/OU+VzbYK/OPYxsqotv23pJy3lPQXU+SwXyfjk6pY1hO+Ou/M0A7GaO+XcMO21iZTrb7sz9c4zBeM0NQBqrjk3ecgQ/QkJJPVjnC9hCTWIbAlquCVKzDEDefmcozT7vCnMyRAReRmlytP2IBuWednr6bgxstneKpLnoCyBO9zyQ3B9iO8KztiZKC9C4HBohEfBlYe+DpbxYmgHFuUohDdyP+w3cUsi783iiUTyIfI/hHTOmTR/9S6hDTOQ8Nle87FAPLkuOIKlKr5VTU+PcA4XkN3JMvmCiHLF2Lk/OsNY6WJSKon5eDY/PU3kwIfTTxs6BIr4RgRclABAW4vDXsptBgmQ9xIZYnHB0d9/CvJH5jfaNrviff03GUc6n8NCgoSBLBtqbiCGVnkiLzzjiiJ9EE7/YZNWHKBGf2tpnbsRIhWgIJVjfmRy2mQXXVKq9n8EXSjddHEdoRQiZXEGC6KIyXcZktLzfM20KC9Ts4c+mFdOxoXXTFSHGdXUIQDxHyKJ4YD0PKjkH0NPM1ciQd4BTOgY2a2RpwTAYJhz4sbifg1RieChF72SkzRqKrwunyQ1MC8iUC0n4RfDh4ETv2L+7u/9egQL1qMZoRGCrnXxTy2zU4vs9hcS/NTtfERHOozSPxnfPqQFDSG4JpJ0JiEao8U0bMj3jM5fEHkF/SY+spsoME0N0yukbtZR8VQi+xITCvJN0oRvuVOf8rYC0FuiuKdtY128KCsOwKEZBxwDYbJVvqnE2xOtRfj86tUaqP5CQFafZJnbfx8kV6HKEy5HwMooqiD3lqXyyXnwf/T0g1GJ978dmqxgKq64PIw9B+G41DlzQc9/O7WVq2DRPBRkrE1U7asJvm0y2n3kB4msAs9nszUhmaxS6GIaa3GAnaflnwsqKehXEzEJ/W+wNAP0rpXwGQ2MusbT7ZYyMUltqth97xAfp0qxv55qQZQDbcy+wd5tqm4dghAt3m8V6s4JeTet6VVwj1h/BtfEzxLFIhgdC2TxXu6DJI8RIGEppaXExPT6I1WoYk0grhoV2OYhWqmn2yT+peb37IKzOkiUp0O3kXykOSk0dqGmaoUafhRDla15NRukbjFlyqvjO+SHTKtdsN3+9TxTjlLVcW4RTMSWKo2ooQ+vqENm1RG8KCPLzlNB+zKDD6++O3Cj/Y0faGpXjnwoValSckMfbuy7Le2ZBbuHGeL4pTO7MRZytLXkPfbm/XXTlJGl6hmMlbMPRs4lZjjUkjXject1UMIhbRPAzJLLX15JEV6irJ2cbTV5gt5pwJD+gpUBsTigAXgxUfCMeVaJDmxcgGnct2fNQq7aHWnU1rybdHsiBSF+8bfGtNiaVs0M55F19eB6tPXbgoWiZ0OM5RooNQwI6kT78piGYxuTV8KodrXvtttvbRlKk5GeGAJZtWU0oesAo/Q5iHoNcsyVZWQuLvNn1xFYId62YWz4qz+yiqv/Ko5Uq85yy0X9Vvfp/o4zPFORb/XgjTXUYcWPXH8E8RgovXVudgQqjG6J8ke6PY9bfFZ9jBDnK5U79TFb3xs4kc/ARHUcGB04lLx+ivDwiWWMLq9ZAA0FcQUpi/u1p6sPZvd9tQ6JNlsoBuktwnKywnUNLa6kLMx9lHQrYtYGucfOGwTQKUpbVBG7cC/SSEBMBfP30tPo5HTP49hsi/xwhkmCJXz+sOmLvwCJpvyK47ZAU60rd9dLMxuRiP1aLXYS4g0y/fc4tHZiFz1NaLzZO04Xnz+e7hWCcXcIYx+af/E1wuSe1cbWP2UKGZimjn9/A/J2sX9X1AKoI8SGW+2JCIj0UrVWqKayAsJf1oysUPWMLwNDW/IFETXOdI1eVn9E6jvnhzVOehUl6OQztt6T+Q+j/0RDwyzH2ssBEbpTB5PYTzVRoLku76l4xwhKAjdsApszWEQw4qCxTcZwZ9mYJgt7BsmwBGOh1tSoFeekHosreQVRn1s8AEJ5SM5x7qmogLU1rx7R69Dr2w7crK0lD7sop2QIqTvlzIrAKPpia/D8sfgHaxyh3g5TPcN5b5yaFpKI7OsC7OYwU2yMr64PzPZg0Po6sxvZVq9dwXpoIV6YddUidDz2XR1RhrFyRQFIs6lWzll+G5uN8u5Pu9yOrSmKkyA/yUz2UxWHy9E2SL783aouNiC1YTGyoHjKISbh4BQCo0+z99CFeXqQIh0QswzdF6Y61gKl1J/Spxc65Iu2xiY+I/r9qSrtUtGzr5ag3+LQ2kKCGa9Zpde5Xw5tUmFD04JkTb150W/HzHL9Mdi4S9BhoSRkneB7mwIb6NvNk7vzTLtP1RktolFn6EX/pb4ASc72Jwea0mEa9LEor6QiB0EFYPvmoZoyC/qKfP8cTV88Jtwuye6M8R6xwQxqyRikuYG6w5e+XN4wuDD4h32N+5dlEWC6Qxsd7c+aarxpSzYNPdD2EFVvMbtJSYdirN+yKyN+C7zHzDJDFJYtCDlIBE/vNuJF36Q79Y4OH2ky51aTw+5/7q95thAq/4mS2TdwsxBh+PzRmZf6QOEXqwIk+VQi6Dc4Mk2QpGeVkz1mV3PSZDP3m6BLtua8zZ8=",
+  "signature_mldsa65": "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"
+}
