@@ -21,11 +21,12 @@
   "OS-Software__Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF.manifest.json",
   "strata-engine__Qwen4-35B-A3B-Strata.manifest.json",
   "unsloth__DeepSeek-V4.1-Flash-1214-GGUF.manifest.json",
-  "LoyalAI__loyal-6gb.manifest.json",
   "orcarouter__Qwen4-35B-A3B-abliterated-GGUF.manifest.json",
+  "LoyalAI__loyal-6gb.manifest.json",
   "ampixa__sanoTTS.manifest.json",
   "Kujirachan__Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF.manifest.json",
-  "alesha-pro__Muse-Glimmer-1.5-30B-refusal-direction.manifest.json",
   "Zyphra__ZONOS3-Small.manifest.json",
+  "nvidia__NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.manifest.json",
+  "alesha-pro__Muse-Glimmer-1.5-30B-refusal-direction.manifest.json",
   "peasantsmith__DeepSeek-V4.1-Flash-1214-Maya-GGUF.manifest.json"
 ]
